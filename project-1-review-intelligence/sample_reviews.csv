@@ -1,0 +1,7 @@
+review_id,business_name,category,Review Text,rating
+R-1001,Blue Bean Cafe,restaurant,"The coffee was excellent and staff were friendly, but the waiting time was too long.",4
+R-1002,Blue Bean Cafe,restaurant,Food was cold and the washroom was dirty. Very disappointing.,1
+R-1003,Blue Bean Cafe,restaurant,Good ambience and tasty food. Prices are a little expensive.,4
+R-1004,Harbor Stay,hotel,Room was clean and comfortable. The location is convenient.,5
+R-1005,City Mart,retail,The product was damaged and staff were unhelpful during billing.,2
+R-1006,Care Plus,healthcare,"Doctor explained the treatment clearly, but appointment waiting was slow.",3
